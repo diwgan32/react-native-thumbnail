@@ -20,6 +20,12 @@ Get thumbnail from local media. Currently, it only supports for video. Modified 
 3. In XCode, in the project navigator, select your project. Add `libRNThumbnail.a` to your project's `Build Phases` ➜ `Link Binary With Libraries`
 4. Run your project (`Cmd+R`)<
 
+##### Swift Package Manager (React Native 0.88+)
+
+The package ships a `Package.swift` for apps that use React Native's SwiftPM setup
+(`npx react-native spm add`). It is picked up by autolinking, no manual steps are needed.
+Under SwiftPM the package requires iOS 15.1 or later.
+
 #### Android
 
 1. Open up `android/app/src/main/java/[...]/MainActivity.java`

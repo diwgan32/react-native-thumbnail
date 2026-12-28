@@ -9,6 +9,9 @@
   "keywords": [
     "react-native"
   ],
+  "swiftpmConfig": {
+    "name": "RNThumbnail"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/phuochau/react-native-thumbnail.git"
